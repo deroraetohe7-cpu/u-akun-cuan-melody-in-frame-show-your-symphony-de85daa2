@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Melody — SYMPHONY Prelude</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; }
+  body {
+    background: linear-gradient(160deg, #0c1130 0%, #182153 55%, #10173d 100%);
+    color: #f4efe2;
+    font-family: "Noto Sans", "DejaVu Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .card {
+    width: 944px;
+    height: 944px;
+    border: 2px solid #c9a227;
+    outline: 1px solid rgba(201, 162, 39, 0.45);
+    outline-offset: 10px;
+    padding: 56px 52px 44px;
+    text-align: center;
+  }
+  .brand {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-size: 44px;
+    letter-spacing: 14px;
+    font-weight: 700;
+    color: #f4efe2;
+  }
+  .brand .note { color: #c9a227; }
+  .prelude {
+    margin-top: 6px;
+    font-size: 21px;
+    letter-spacing: 12px;
+    color: #c9a227;
+    text-transform: uppercase;
+  }
+  .rule {
+    width: 120px;
+    height: 2px;
+    background: #c9a227;
+    margin: 30px auto 26px;
+  }
+  h1 {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-size: 58px;
+    letter-spacing: 8px;
+    font-weight: 700;
+  }
+  .sub {
+    margin-top: 10px;
+    font-size: 21px;
+    letter-spacing: 3px;
+    color: #cfc8b4;
+  }
+  svg.staff { display: block; margin: 22px auto 0; }
+  .pass {
+    margin-top: 8px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 22px;
+  }
+  .pass .label {
+    font-size: 26px;
+    letter-spacing: 6px;
+    color: #cfc8b4;
+    text-transform: uppercase;
+  }
+  .pass .number {
+    font-family: "Noto Serif", "DejaVu Serif", serif;
+    font-size: 104px;
+    font-weight: 700;
+    color: #e8c84a;
+    line-height: 1;
+  }
+  .pass .tag {
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: #c9a227;
+    text-transform: uppercase;
+  }
+  .caption {
+    margin-top: 26px;
+    font-size: 21px;
+    letter-spacing: 1px;
+    color: #e6dfc9;
+  }
+  .foot {
+    margin-top: 22px;
+    font-size: 18px;
+    letter-spacing: 4px;
+    color: #9a937e;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand"><span class="note">&#9834;</span> SYMPHONY</div>
+    <div class="prelude">Prelude</div>
+    <div class="rule"></div>
+    <h1>YOUR MELODY</h1>
+    <div class="sub">Eight notes &mdash; one melody, yours</div>
+
+    <!-- Staff: treble lines, melody C5 E5 G5 A5 G5 E5 D5 C5 -->
+    <svg class="staff" width="840" height="330" viewBox="0 0 840 330" xmlns="http://www.w3.org/2000/svg">
+      <!-- staff lines: F5 D5 B4 G4 E4 -->
+      <g stroke="#8f96b8" stroke-width="2">
+        <line x1="40" y1="90" x2="800" y2="90"/>
+        <line x1="40" y1="120" x2="800" y2="120"/>
+        <line x1="40" y1="150" x2="800" y2="150"/>
+        <line x1="40" y1="180" x2="800" y2="180"/>
+        <line x1="40" y1="210" x2="800" y2="210"/>
+      </g>
+      <!-- bar lines -->
+      <g stroke="#8f96b8" stroke-width="2">
+        <line x1="40" y1="90" x2="40" y2="210"/>
+        <line x1="800" y1="90" x2="800" y2="210"/>
+      </g>
+      <!-- ledger line for A5 (note 4) -->
+      <line x1="368" y1="60" x2="432" y2="60" stroke="#8f96b8" stroke-width="2"/>
+      <!-- note numbers 1-8 -->
+      <g fill="#c9a227" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+        <text x="90" y="34">1</text><text x="190" y="34">2</text>
+        <text x="290" y="34">3</text><text x="390" y="34">4</text>
+        <text x="490" y="34">5</text><text x="590" y="34">6</text>
+        <text x="690" y="34">7</text><text x="790" y="34">8</text>
+      </g>
+      <!-- notes: (x, y) C5=135 E5=105 G5=75 A5=60 D5=120 ; stems down -->
+      <g fill="#f4efe2" stroke="#f4efe2" stroke-width="4">
+        <ellipse cx="90" cy="135" rx="17" ry="12" transform="rotate(-18 90 135)"/><line x1="75" y1="137" x2="75" y2="205"/>
+        <ellipse cx="190" cy="105" rx="17" ry="12" transform="rotate(-18 190 105)"/><line x1="175" y1="107" x2="175" y2="175"/>
+        <ellipse cx="290" cy="75" rx="17" ry="12" transform="rotate(-18 290 75)"/><line x1="275" y1="77" x2="275" y2="145"/>
+        <ellipse cx="390" cy="60" rx="17" ry="12" transform="rotate(-18 390 60)" fill="#e8c84a" stroke="#e8c84a"/><line x1="375" y1="62" x2="375" y2="130" stroke="#e8c84a"/>
+        <ellipse cx="490" cy="75" rx="17" ry="12" transform="rotate(-18 490 75)"/><line x1="475" y1="77" x2="475" y2="145"/>
+        <ellipse cx="590" cy="105" rx="17" ry="12" transform="rotate(-18 590 105)"/><line x1="575" y1="107" x2="575" y2="175"/>
+        <ellipse cx="690" cy="120" rx="17" ry="12" transform="rotate(-18 690 120)"/><line x1="675" y1="122" x2="675" y2="190"/>
+        <ellipse cx="790" cy="135" rx="17" ry="12" transform="rotate(-18 790 135)"/><line x1="775" y1="137" x2="775" y2="205"/>
+      </g>
+      <!-- note names -->
+      <g fill="#f4efe2" font-family="Noto Serif, DejaVu Serif, serif" font-size="42" font-weight="700" text-anchor="middle">
+        <text x="90" y="268">C</text><text x="190" y="268">E</text>
+        <text x="290" y="268">G</text><text x="390" y="268" fill="#e8c84a">A</text>
+        <text x="490" y="268">G</text><text x="590" y="268">E</text>
+        <text x="690" y="268">D</text><text x="790" y="268">C</text>
+      </g>
+      <g fill="#9a937e" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="17" letter-spacing="2" text-anchor="middle">
+        <text x="90" y="300">DO</text><text x="190" y="300">MI</text>
+        <text x="290" y="300">SOL</text><text x="390" y="300">LA</text>
+        <text x="490" y="300">SOL</text><text x="590" y="300">MI</text>
+        <text x="690" y="300">RE</text><text x="790" y="300">DO</text>
+      </g>
+    </svg>
+
+    <div class="pass">
+      <span class="label">Melody No.</span>
+      <span class="number">042</span>
+      <span class="tag">Prelude Pass</span>
+    </div>
+    <div class="caption">All eight notes shown in full &mdash; nothing cropped, nothing blurred.</div>
+    <div class="foot">Symphony Prelude &middot; BNB Chain</div>
+  </div>
+</body>
+</html>
